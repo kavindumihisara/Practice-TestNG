@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name ="testng parameter">
+
+    <parameter name="val01" value="60"></parameter>
+    <parameter name="val02" value="20"></parameter>
+
+    <test name="params1">
+        <classes>
+            <class name="testNG.parameter.parameterTest01"></class>
+        </classes>
+    </test>
+
+    <test name="params2">
+        <classes>
+            <class name="testNG.parameter.parameterTest02"></class>
+        </classes>
+    </test>
+
+</suite>
